@@ -1,8 +1,8 @@
 # Protótipo · Gestão e Planeamento em Turismo (UA)
 
-> ⚠️ **Protótipo académico.** Este site não é a página oficial da Universidade de Aveiro. Foi feito no âmbito de um trabalho de grupo e serve apenas para demonstração. Os formulários não enviam nem guardam dados.
+>  **Protótipo académico.** Este site não é a página oficial da Universidade de Aveiro. Foi feito no âmbito de um trabalho de grupo e serve apenas para demonstração. Os formulários não enviam nem guardam dados.
 
-🔗 **Ver o protótipo:** https://kr4zy2002.github.io/Website_GPT/
+**Ver o protótipo:** https://kr4zy2002.github.io/Website_GPT/
 
 ## Sobre o projeto
 
