@@ -1,8 +1,8 @@
 # Protótipo · Gestão e Planeamento em Turismo (UA)
 
-> **Protótipo académico.** Este site não é a página oficial da Universidade de Aveiro. Foi feito no âmbito de um trabalho de grupo e serve apenas para demonstração. Os formulários não enviam nem guardam dados.
+> ⚠️ **Protótipo académico.** Este site não é a página oficial da Universidade de Aveiro. Foi feito no âmbito de um trabalho de grupo e serve apenas para demonstração. Os formulários não enviam nem guardam dados.
 
-**Ver o protótipo:** https://kr4zy2002.github.io/Website_GPT/
+🔗 **Ver o protótipo:** https://kr4zy2002.github.io/Website_GPT/
 
 ## Sobre o projeto
 
@@ -26,7 +26,15 @@ O protótipo começou na tarefa A4 (website/landing page) e foi evoluindo ao lon
 
 ## Aspetos técnicos
 
-- O site é um único ficheiro `index.html`, sem dependências locais. As imagens estão incorporadas no próprio ficheiro e só as fontes são carregadas a partir do Google Fonts.
+- HTML, CSS e JavaScript simples, sem frameworks nem build. Só as fontes são carregadas a partir do Google Fonts.
+
+```
+index.html      → estrutura e conteúdo de todas as páginas
+style.css       → estilos
+script.js       → navegação entre páginas, separadores, FAQ, modais, simulador de nota e eventos de medição
+assets/         → logótipo, imagens de capa e vídeo do A7
+```
+
 - É responsivo e adapta-se a computador e telemóvel.
 - Os eventos de medição estão marcados com atributos `data-ev` para demonstrar o plano de métricas, mas não são enviados para nenhum serviço de analytics.
 - A página tem a etiqueta `noindex`, para não aparecer nos motores de busca.
@@ -34,7 +42,7 @@ O protótipo começou na tarefa A4 (website/landing page) e foi evoluindo ao lon
 
 ## Atualizar o site
 
-1. Substitui o `index.html` no repositório (**Add file → Upload files**) e faz *Commit changes*.
+1. Carrega os ficheiros alterados (`index.html`, `style.css`, `script.js` ou o que estiver em `assets/`) com **Add file → Upload files** e faz *Commit changes*. Os ficheiros com o mesmo nome são substituídos.
 2. Espera 1–2 minutos até a tarefa *pages build and deployment* terminar no separador **Actions**.
 
 ## Autores
